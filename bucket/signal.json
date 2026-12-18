@@ -1,16 +1,16 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "A lightweight desktop companion that connects AI coding agents with Discord Rich Presence.",
   "homepage": "https://github.com/Skiidig/SIGNAL",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Skiidig/SIGNAL/releases/download/v2.3.0/SIGNAL_2.3.0_x64-portable.zip",
-      "hash": "74ec7979cc0c4a815fb278a13165446a2e694504a2eff79dac08e434c58485a5"
+      "url": "https://github.com/Skiidig/SIGNAL/releases/download/v2.4.0/SIGNAL_2.4.0_x64-portable.zip",
+      "hash": "f39784358e1e00dd687159a1e196b05de28148009c26f040953b6e8f7e072dfe"
     },
     "arm64": {
-      "url": "https://github.com/Skiidig/SIGNAL/releases/download/v2.3.0/SIGNAL_2.3.0_arm64-portable.zip",
-      "hash": "255c7b9cfb0f09816d5761ccfc10370979c5510b3dde5c63001aaa47a5ed4823"
+      "url": "https://github.com/Skiidig/SIGNAL/releases/download/v2.4.0/SIGNAL_2.4.0_arm64-portable.zip",
+      "hash": "58d3152d2708eade633908ac6fc1f7a9331f483d650fad66b5e2daf33652cef3"
     }
   },
   "bin": [
